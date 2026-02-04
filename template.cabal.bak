@@ -72,6 +72,7 @@ common common-options
     -fno-unbox-strict-fields
   build-depends:
     base,
+    containers,
     Cabal,
 
     -- clash-prelude will set suitable version bounds for the plugins

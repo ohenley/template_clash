@@ -8,6 +8,7 @@
 module Template where
 
 import Clash.Prelude
+import Noize
 
 -- Create a domain with the frequency of your input clock. For this example we used
 -- 50 MHz.

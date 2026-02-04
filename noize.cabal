@@ -1,0 +1,46 @@
+cabal-version:       2.4
+name:                noize
+version:             0.1
+license:             BSD-2-Clause
+author:              Olivier Henley <olivier.henley@gmail.com>
+maintainer:          Olivier Henley <olivier.henley@gmail.com>
+build-type:          Simple
+
+common common-options
+  default-language: Haskell2010
+  ghc-options:
+    -Wall
+    -Wcompat
+
+library
+  import: common-options
+  hs-source-dirs: src
+  exposed-modules:
+    Base
+    Noize
+    Examples
+    Coordinator
+  other-modules:
+    IIL
+    CompileIIL
+    Scheduler
+  build-depends:
+    base,
+    containers
+
+executable noize
+  import: common-options
+  hs-source-dirs: src
+  main-is: Main.hs
+  other-modules:
+    IIL
+    CompileIIL
+    Scheduler
+    Coordinator
+    Examples
+    Noize
+    Base
+  build-depends:
+    base,
+    containers,
+    noize
